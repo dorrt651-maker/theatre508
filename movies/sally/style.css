@@ -108,7 +108,7 @@ h3{
     
 }
 
-@media (max-width:430px){
+@media (max-width:393px){
     body{
         height:932px;
         width: 393px;
@@ -116,7 +116,7 @@ h3{
 
     h1{
         font-size:70px;
-        top:50px;
+        top:60px;
         left: 10px;
         
     }
@@ -145,6 +145,7 @@ h3{
     }
 
     .header_image{
+        /* width:90vw; */
         height:130vh;
     }
 
